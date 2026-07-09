@@ -517,7 +517,7 @@ class SpecialContact extends UnlistedSpecialPage {
 				$name = $field['label'];
 			}
 
-			$text .= "{$name}: $value\n";
+			$text .= "$value\n";
 		}
 
 		$hookRunner = $this->getContactPageHookRunner();
