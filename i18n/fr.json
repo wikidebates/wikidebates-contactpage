@@ -25,7 +25,7 @@
 	"contactpage-subject-and-sender-withip": "$1 (de $2 à $3)",
 	"contactpage-fromname": "Votre nom :",
 	"contactpage-fromaddress": "Votre adresse de courriel :",
-	"contactpage-formfootnotes": "(nécessaire si vous désirez une réponse)",
+	"contactpage-formfootnotes": "",
 	"contactpage-includeip": "Inclure mon adresse IP dans ce message.",
 	"contactpage-usermailererror": "Erreur renvoyée par l’objet Courriel : $1",
 	"contactpage-captcha-error": "Erreur de CAPTCHA",
